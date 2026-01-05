@@ -1,0 +1,117 @@
+body {
+    background-color: rgb(44, 2, 2);
+}
+
+
+header { 
+    background-color: rgb(21, 20, 20);
+    margin: 20px;
+    border: 3px solid black;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;  /* centra todo el contenido del header */
+    align-items: center;
+    gap: 25%; /* controla separación entre bloque logo-titulo y nav */
+    padding: 20px; /* menos padding para que no quede tan separado */
+}
+
+header img {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 200px; /* tamaño fijo más controlado */
+    height: auto;
+    border-radius: 50%;
+}
+
+
+.logo-titulo {
+    padding: 10px 20px; /* menos padding para que no quede tan separado */
+    display: flex;
+    flex-direction: column; /* coloca logo y título en columna */
+    align-items: center;
+    gap: 1px; /* espacio entre logo y texto */
+}
+
+.logo-titulo h1 {
+    font-size: 30px; /* tamaño de fuente más grande */
+    margin: 0;
+    text-align: center;
+    color: rgb(171, 173, 175);
+}
+
+nav ul {
+    color: rgb(191, 193, 194);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border: 3px solid rgb(191, 188, 188);
+    border-radius: 10px;
+    font-size: 20px;
+    display: flex;
+    gap: 100px; /* espacio entre enlaces */
+    list-style: none;
+    margin: 0;
+    padding: 20px; /* menos padding para que no quede tan separado */
+}
+
+section {
+    background-color: rgb(18, 18, 17);
+    margin: 20px;
+    border: 3px solid black;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+section h1 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: rgb(165, 166, 168);
+}
+
+.contenedor-peliculas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 15%;
+  background-color: rgb(31, 29, 29);
+  border: 3px solid black;
+  border-radius: 10px;
+  padding: 30px;
+  box-sizing: border-box;
+  overflow: hidden; /* evita que el contenido se salga visualmente */
+}
+
+.pelicula {
+  width: 250px;
+  min-height: 450px; /* asegura que todas tengan la misma altura */
+  background-color: white;
+  border: 3px solid black;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  overflow: hidden; /* impide que las imágenes sobresalgan */
+}
+
+.pelicula img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover; /* recorta o ajusta la imagen sin deformarla */
+  border-bottom: 3px solid black;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
